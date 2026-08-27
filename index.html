@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>deKor — Live with Objects of Meaning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="side-label">Curated in Los Angeles — Est. 2014</div>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    <div class="ann-marquee">
+      <span>&#10022; Timeless Interiors for a Beautiful You &#10022;</span>
+      <span>&#10022; Free White-Glove Delivery on U.S. Orders &#10022;</span>
+      <span>&#10022; Timeless Interiors for a Beautiful You &#10022;</span>
+      <span>&#10022; Free White-Glove Delivery on U.S. Orders &#10022;</span>
+    </div>
+    <div class="ann-right">
+      Follow Us
+      <div class="ann-social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6c0 2.4-1.4 4.5-3.5 5.5-.3-1.2-.6-3 .1-4.3.5-1.5 3.4-2 3.4-2s-.2-.5-.2-1.1c0-1-.6-1.8-1.4-1.8-.6 0-1 .5-1 1 0 .6.4 1 .4 1s-.3 1.5-1 2.7c-.5 1.2-1.4 1.6-2.3 1.6-1 0-1.8-.6-1.8-1.8 0-1.4.9-2.2 1.9-2.2.6 0 1 .4 1 .9z"/><circle cx="12" cy="12" r="10"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <div class="header-wrap" id="siteHeader">
+    <header class="site-header">
+      <button class="header__menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      </button>
+      <a class="header__brand" href="#">deKor</a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="main-nav__list" id="headerNav">
+            <li class="main-nav__item"><a href="#edit">New</a></li>
+           <li class="main-nav__item">
+            <a href="#edit"> Furniture <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">New Furniture</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/11408618/pexels-photo-11408618.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Sofas"><i>01</i>Sofas</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/1743226/pexels-photo-1743226.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Sectionals"><i>02</i>Sectionals</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/2343468/pexels-photo-2343468.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Chairs"><i>03</i>Chairs</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/30440152/pexels-photo-30440152.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Coffee Tables"><i>04</i>Coffee Tables</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/30336909/pexels-photo-30336909.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Dining Tables"><i>05</i>Dining Tables</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/18873546/pexels-photo-18873546.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Desks &amp; Storage"><i>06</i>Desks &amp; Storage</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/7166636/pexels-photo-7166636.jpeg?auto=compress&cs=tinysrgb&w=640" alt="New sofa" loading="lazy" />
+                  <span class="mega-panel__card-tag">Featured</span>
+                  <div class="mega-panel__card-body">
+                    <strong>The Rolled Arm Sofa</strong>
+                    <span>Just Landed <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="#edit">Custom <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">Custom</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/6438762/pexels-photo-6438762.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Custom Sofas"><i>01</i>Custom Sofas</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/6758245/pexels-photo-6758245.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Custom Upholstery"><i>02</i>Custom Upholstery</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/6480707/pexels-photo-6480707.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Fabrics &amp; Leathers"><i>03</i>Fabrics &amp; Leathers</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/7749060/pexels-photo-7749060.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Finish Options"><i>04</i>Finish Options</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/6580377/pexels-photo-6580377.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Design Consultation"><i>05</i>Design Consultation</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/8082211/pexels-photo-8082211.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Trade Program"><i>06</i>Trade Program</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/7001068/pexels-photo-7001068.jpeg?auto=compress&cs=tinysrgb&w=640" alt="Custom furniture" loading="lazy" />
+                  <span class="mega-panel__card-tag">Made to Order</span>
+                  <div class="mega-panel__card-body">
+                    <strong>Built Around You</strong>
+                    <span>Start Designing <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="main-nav__item"><a href="#edit">Ready to Ship</a></li>
+          <li class="main-nav__item"><a href="#edit">Vintage</a></li>
+          <li class="main-nav__item">
+            <a href="#edit">Lighting <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">Lighting</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/32684360/pexels-photo-32684360.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Floor Lamps"><i>01</i>Floor Lamps</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/10232167/pexels-photo-10232167.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Table Lamps"><i>02</i>Table Lamps</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/36551673/pexels-photo-36551673.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Ceiling Lights"><i>03</i>Ceiling Lights</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/16433482/pexels-photo-16433482.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Wall Sconces"><i>04</i>Wall Sconces</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/12128458/pexels-photo-12128458.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Outdoor Lighting"><i>05</i>Outdoor Lighting</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/29236098/pexels-photo-29236098.jpeg?auto=compress&cs=tinysrgb&w=640" alt="Lighting" loading="lazy" />
+                  <span class="mega-panel__card-tag">Featured</span>
+                  <div class="mega-panel__card-body">
+                    <strong>Warm After Dark</strong>
+                    <span>Shop Lamps <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="#edit">Art + Ceramics <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">Art + Ceramics</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/29149067/pexels-photo-29149067.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Wall Art"><i>01</i>Wall Art</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/37716684/pexels-photo-37716684.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Ceramics"><i>02</i>Ceramics</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/38408974/pexels-photo-38408974.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Vases"><i>03</i>Vases</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/31687846/pexels-photo-31687846.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Sculpture"><i>04</i>Sculpture</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/7674557/pexels-photo-7674557.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Tabletop Objects"><i>05</i>Tabletop Objects</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/37716684/pexels-photo-37716684.jpeg?auto=compress&cs=tinysrgb&w=640" alt="Ceramics" loading="lazy" />
+                  <span class="mega-panel__card-tag">Handmade</span>
+                  <div class="mega-panel__card-body">
+                    <strong>Objects with Soul</strong>
+                    <span>Discover More <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="#edit">Rugs <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">Rugs</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/3957601/pexels-photo-3957601.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Area Rugs"><i>01</i>Area Rugs</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/34084602/pexels-photo-34084602.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Runners"><i>02</i>Runners</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/38791646/pexels-photo-38791646.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Outdoor Rugs"><i>03</i>Outdoor Rugs</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/36203095/pexels-photo-36203095.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Vintage Rugs"><i>04</i>Vintage Rugs</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/6958126/pexels-photo-6958126.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Kids &amp; Nursery"><i>05</i>Kids &amp; Nursery</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/3957601/pexels-photo-3957601.jpeg?auto=compress&cs=tinysrgb&w=640" alt="Rugs" loading="lazy" />
+                  <span class="mega-panel__card-tag">Handwoven</span>
+                  <div class="mega-panel__card-body">
+                    <strong>Textures Underfoot</strong>
+                    <span>Shop Rugs <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="#edit">Pillows + Throws <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">Pillows + Throws</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/1239298/pexels-photo-1239298.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Decorative Pillows"><i>01</i>Decorative Pillows</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/6970059/pexels-photo-6970059.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Throws"><i>02</i>Throws</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/5490367/pexels-photo-5490367.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Blankets"><i>03</i>Blankets</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/2082087/pexels-photo-2082087.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Bedding"><i>04</i>Bedding</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/34988201/pexels-photo-34988201.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Fabric by the Yard"><i>05</i>Fabric by the Yard</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/6970059/pexels-photo-6970059.jpeg?auto=compress&cs=tinysrgb&w=640" alt="Pillows and throws" loading="lazy" />
+                  <span class="mega-panel__card-tag">Soft Textures</span>
+                  <div class="mega-panel__card-body">
+                    <strong>Layer &amp; Lounge</strong>
+                    <span>Shop Textiles <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="#edit">Decor + Tabletop <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">Decor + Tabletop</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/27138849/pexels-photo-27138849.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Serveware"><i>01</i>Serveware</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/29789480/pexels-photo-29789480.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Candles"><i>02</i>Candles</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/20781348/pexels-photo-20781348.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Mirrors"><i>03</i>Mirrors</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/10223577/pexels-photo-10223577.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Books"><i>04</i>Books</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/35741389/pexels-photo-35741389.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Decorative Objects"><i>05</i>Decorative Objects</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/29149067/pexels-photo-29149067.jpeg?auto=compress&cs=tinysrgb&w=640" alt="Decor and tabletop" loading="lazy" />
+                  <span class="mega-panel__card-tag">Finishing Touches</span>
+                  <div class="mega-panel__card-body">
+                    <strong>Every Detail Counts</strong>
+                    <span>Explore Decor <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="main-nav__item sale">
+            <a href="#edit">Sale <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-panel__col">
+                  <p class="mega-panel__heading">Sale</p>
+                  <div class="mega-panel__links">
+                    <a href="#edit" data-img="https://images.pexels.com/photos/7166636/pexels-photo-7166636.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Furniture Sale"><i>01</i>Furniture Sale</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/1146568/pexels-photo-1146568.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Lighting Sale"><i>02</i>Lighting Sale</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/3957601/pexels-photo-3957601.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Rug Sale"><i>03</i>Rug Sale</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/7119222/pexels-photo-7119222.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Accessories Sale"><i>04</i>Accessories Sale</a>
+                    <a href="#edit" data-img="https://images.pexels.com/photos/2029663/pexels-photo-2029663.jpeg?auto=compress&cs=tinysrgb&w=640" data-name="Final Pieces"><i>05</i>Final Pieces</a>
+                  </div>
+                </div>
+                <a class="mega-panel__card" href="#edit">
+                  <img src="https://images.pexels.com/photos/5998030/pexels-photo-5998030.jpeg?auto=compress&cs=tinysrgb&w=640" alt="Sale items" loading="lazy" />
+                  <span class="mega-panel__card-tag" style="background:var(--sale)">Limited Time</span>
+                  <div class="mega-panel__card-body">
+                    <strong>Up to 40% Off</strong>
+                    <span>Shop the Sale <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="header__icon" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+        <button class="header__icon" aria-label="Account"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <button class="header__icon" id="openCart" aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Mobile menu panel -->
+  <div class="mobile-menu" id="mobileMenu">
+    <details><summary>New Furniture</summary><div class="mm-links">
+      <a href="#edit">Sofas</a><a href="#edit">Sectionals</a><a href="#edit">Chairs</a><a href="#edit">Coffee Tables</a><a href="#edit">Dining Tables</a><a href="#edit">Desks &amp; Storage</a>
+    </div></details>
+    <details><summary>Custom</summary><div class="mm-links">
+      <a href="#edit">Custom Sofas</a><a href="#edit">Custom Upholstery</a><a href="#edit">Fabrics &amp; Leathers</a><a href="#edit">Finish Options</a><a href="#edit">Design Consultation</a><a href="#edit">Trade Program</a>
+    </div></details>
+    <a href="#edit" class="mm-top">Ready to Ship</a>
+    <a href="#edit" class="mm-top">Vintage</a>
+    <details><summary>Lighting</summary><div class="mm-links">
+      <a href="#edit">Floor Lamps</a><a href="#edit">Table Lamps</a><a href="#edit">Ceiling Lights</a><a href="#edit">Wall Sconces</a><a href="#edit">Outdoor Lighting</a>
+    </div></details>
+    <details><summary>Art + Ceramics</summary><div class="mm-links">
+      <a href="#edit">Wall Art</a><a href="#edit">Ceramics</a><a href="#edit">Vases</a><a href="#edit">Sculpture</a><a href="#edit">Tabletop Objects</a>
+    </div></details>
+    <details><summary>Rugs</summary><div class="mm-links">
+      <a href="#edit">Area Rugs</a><a href="#edit">Runners</a><a href="#edit">Outdoor Rugs</a><a href="#edit">Vintage Rugs</a><a href="#edit">Kids &amp; Nursery</a>
+    </div></details>
+    <details><summary>Pillows + Throws</summary><div class="mm-links">
+      <a href="#edit">Decorative Pillows</a><a href="#edit">Throws</a><a href="#edit">Blankets</a><a href="#edit">Bedding</a><a href="#edit">Fabric by the Yard</a>
+    </div></details>
+    <details><summary>Decor + Tabletop</summary><div class="mm-links">
+      <a href="#edit">Serveware</a><a href="#edit">Candles</a><a href="#edit">Mirrors</a><a href="#edit">Books</a><a href="#edit">Decorative Objects</a>
+    </div></details>
+    <details><summary>Sale</summary><div class="mm-links">
+      <a href="#edit">Furniture Sale</a><a href="#edit">Lighting Sale</a><a href="#edit">Rug Sale</a><a href="#edit">Accessories Sale</a><a href="#edit">Final Pieces</a>
+    </div></details>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" data-parallax><img src="https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="Sunlit living room" fetchpriority="high" /></div>
+    <div class="hero__veil"></div>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow hero-anim" style="--d:.1s">The 2026 Collection</p>
+        <h1 class="hero__title">
+          <span class="hero-anim" style="--d:.2s">Live with</span>
+          <span class="hero-anim outline" style="--d:.34s">objects</span>
+          <span class="hero-anim" style="--d:.48s">of <em>meaning.</em></span>
+        </h1>
+        <p class="hero__lede hero-anim" style="--d:.62s">A considered collection of furniture, lighting and hand-made objects — chosen for character, crafted to be lived with.</p>
+        <div class="hero__cta hero-anim" style="--d:.76s">
+          <button class="btn" onclick="document.getElementById('edit').scrollIntoView({behavior:'smooth'})">Explore the Edit
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          <a class="text-link light" href="#rooms">Shop by Room</a>
+        </div>
+      </div>
+      <div class="hero__collage hero-anim" style="--d:.5s">
+        <img class="collage-main" src="https://images.pexels.com/photos/18428085/pexels-photo-18428085.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Rolled Arm Sofa" />
+        <img class="collage-sub" src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Accent chair" />
+        <div class="collage-tag"><span>01</span><p>New · Rolled Arm Sofa</p></div>
+      </div>
+    </div>
+    <div class="hero__scroll">Scroll<span></span></div>
+  </section>
+
+  <!-- MARQUEE DIVIDER -->
+  <div class="marquee" data-word="deKor">
+    <div class="marquee__track">
+      <span>Furniture</span><i>&#10022;</i><span>Lighting</span><i>&#10022;</i><span>Ceramics</span><i>&#10022;</i><span>Textiles</span><i>&#10022;</i><span>Custom</span><i>&#10022;</i>
+      <span>Furniture</span><i>&#10022;</i><span>Lighting</span><i>&#10022;</i><span>Ceramics</span><i>&#10022;</i><span>Textiles</span><i>&#10022;</i><span>Custom</span><i>&#10022;</i>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 1 — SHOP YOUR STYLE
+       ═══════════════════════════════════════════ -->
+  <section class="section shop-style">
+    <div class="page-width">
+      <div class="sec-head-center reveal">
+        <div class="sec-title-row">
+          <p class="eyebrow">Browse Our Collection</p>
+          <div class="sec-title-text">
+            <span class="sec-title-line"></span>
+            <h2>Shop Your Style</h2>
+            <span class="sec-title-line"></span>
+          </div>
+        </div>
+      </div>
+      <div class="style-grid" id="styleGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 2 — EDITORIAL / SHOP THE LOOK
+       ═══════════════════════════════════════════ -->
+  <section class="section editorial-look">
+    <div class="page-width">
+      <div class="editorial-look__grid">
+        <div class="editorial-look__content reveal">
+          <p class="eyebrow">The deKor Edit</p>
+          <h2>Designed for <em>Living</em> —<br>not for looking at.</h2>
+          <p>From sculptural sofas to hand-thrown ceramics, every piece is chosen for character and craft. Build a home that feels entirely, quietly, yours.</p>
+          <div class="editorial-look__chips">
+            <span>Sofas</span><span>Lighting</span><span>Objects</span><span>Textiles</span>
+          </div>
+          <div class="editorial-look__stats">
+            <div class="editorial-stat"><strong data-count="120">0</strong><span>Signature Styles</span></div>
+            <div class="editorial-stat"><strong data-count="200">0</strong><span>Fabrics × Finishes</span></div>
+            <div class="editorial-stat"><strong data-count="50">0</strong><span>Partner Artisans</span></div>
+          </div>
+          <div class="editorial-look__cta">
+            <a class="btn" href="#edit">Shop the Look
+              <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="text-link" href="#">Read Our Story
+              <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+        <div class="editorial-look__media reveal reveal-delay-1">
+          <div class="editorial-look__frame">
+            <img class="editorial-main" src="https://images.pexels.com/photos/6580377/pexels-photo-6580377.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Curated interior" loading="lazy" />
+            <div class="editorial-look__badge">deKor<br><span>Est. 2014</span></div>
+          </div>
+          <div class="editorial-look__float">
+            <img src="https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Styling detail" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 3 — NEW ARRIVALS
+       ═══════════════════════════════════════════ -->
+  <section class="section new-arrivals" id="edit">
+    <div class="page-width">
+      <div class="new-arrivals__head">
+        <div class="new-arrivals__intro reveal">
+          <p class="eyebrow">New Arrivals</p>
+          <div class="sec-title-text">
+            <span class="sec-title-line"></span>
+            <h2>Fresh Finds</h2>
+            <span class="sec-title-line"></span>
+          </div>
+          <p>Discover our latest curated pieces, chosen for character and craft.</p>
+                    <a class="text-link mt-2" href="#">Shop New Arrivals
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+
+      <!--  -->
+      <div class="new-arrivals__rail" id="arrivalsRail"></div>
+        <div class="new-arrivals__beside">
+
+          <div class="new-arrivals__nav reveal">
+            <button class="rail-btn" id="arrivalsPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+            <button class="rail-btn" id="arrivalsNext" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 4 — SHOP BY MOOD
+       ═══════════════════════════════════════════ -->
+  <section class="section shop-mood">
+    <div class="page-width">
+      <div class="sec-head-center reveal">
+        <div class="sec-title-row">
+          <p class="eyebrow">Curated Collections</p>
+          <div class="sec-title-text">
+            <span class="sec-title-line"></span>
+            <h2>Shop by Mood</h2>
+            <span class="sec-title-line"></span>
+          </div>
+        </div>
+      </div>
+      <div class="mood-grid" id="moodGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 5 — CUSTOM FURNITURE
+       ═══════════════════════════════════════════ -->
+  <section class="section custom-feature">
+    <div class="page-width">
+      <div class="custom-feature__grid">
+        <div class="custom-feature__content reveal" style="position: unset;">
+          <p class="eyebrow">Made for Your Space</p>
+          <h2>Custom<br>Furniture</h2>
+          <p>Work with our design team to create pieces that fit your space, your style, and your life. Every custom order is crafted to your specifications.</p>
+          <a class="btn" href="#edit">Explore Custom
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="custom-feature__steps" id="customSteps"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 6 — TWO-COLUMN DISCOVERY
+       ═══════════════════════════════════════════ -->
+  <section class="section discovery">
+    <div class="page-width">
+      <div class="discovery__grid">
+        <div class="discovery__col reveal">
+          <p class="eyebrow">Ready to Ship</p>
+          <h3>Love It? Take It Home.</h3>
+          <p>Instant gratification with pieces ready for immediate delivery.</p>
+          <a class="text-link" href="#edit">Shop Ready to Ship
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          <div class="discovery__thumbs">
+            <a class="discovery__thumb" href="#edit"><img src="https://images.pexels.com/photos/8082311/pexels-photo-8082311.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Linen Slipcover Sofa" loading="lazy"></a>
+            <a class="discovery__thumb" href="#edit"><img src="https://images.pexels.com/photos/7546707/pexels-photo-7546707.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Travertine Coffee Table" loading="lazy"></a>
+            <a class="discovery__thumb" href="#edit"><img src="https://images.pexels.com/photos/37741395/pexels-photo-37741395.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Bouclé Lounge Chair" loading="lazy"></a>
+          </div>
+        </div>
+        <div class="discovery__col reveal reveal-delay-1">
+          <p class="eyebrow">Customer Favorites</p>
+          <h3>Pieces Our Community Loves</h3>
+          <p>Best sellers chosen by thousands of happy customers.</p>
+          <a class="text-link" href="#edit">Shop Best Sellers
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          <div class="discovery__thumbs">
+            <a class="discovery__thumb" href="#edit"><img src="https://images.pexels.com/photos/6580372/pexels-photo-6580372.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Walnut Bookshelf" loading="lazy"></a>
+            <a class="discovery__thumb" href="#edit"><img src="https://images.pexels.com/photos/7587865/pexels-photo-7587865.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Modular Sectional Sofa" loading="lazy"></a>
+            <a class="discovery__thumb" href="#edit"><img src="https://images.pexels.com/photos/2343465/pexels-photo-2343465.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Oak Dining Table" loading="lazy"></a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 7 — STYLED BY YOU
+       ═══════════════════════════════════════════ -->
+  <section class="section social-proof">
+    <div class="page-width">
+      <div class="sec-head-center reveal">
+        <div class="sec-title-row">
+          <p class="eyebrow">Tag Us to Be Featured</p>
+          <div class="sec-title-text">
+            <span class="sec-title-line"></span>
+            <h2>Styled by You</h2>
+            <span class="sec-title-line"></span>
+          </div>
+        </div>
+      </div>
+      <div class="social-grid" id="socialGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 9 — NEWSLETTER
+       ═══════════════════════════════════════════ -->
+  <section class="section newsletter">
+    <div class="page-width">
+      <div class="newsletter__inner reveal">
+        <div class="sec-title-row">
+          <p class="eyebrow">Stay Inspired</p>
+          <div class="sec-title-text" style="justify-content:center;">
+            <span class="sec-title-line"></span>
+            <h2>Be the First to Know</h2>
+            <span class="sec-title-line"></span>
+          </div>
+        </div>
+        <p>New arrivals, design stories, and exclusive offers.</p>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required aria-label="Email address" />
+          <button type="submit" class="btn">Subscribe
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        </form>
+        <p id="newsletterMsg" style="margin-top:14px;color:var(--green);font-size:13px;min-height:18px;"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 10 — TRUST / USP STRIP
+       ═══════════════════════════════════════════ -->
+  <section class="trust-strip">
+    <div class="page-width">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <h4>Worldwide Shipping</h4>
+          <p>Delivered to your doorstep</p>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h4>Made to Order</h4>
+          <p>Crafted just for you</p>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          <h4>Secure Payments</h4>
+          <p>100% protected checkout</p>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+          <h4>Expert Support</h4>
+          <p>Design advice anytime</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="page-width">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">deKor</div>
+          <p>Curated furniture, art &amp; home décor for every space. Timeless interiors for a beautiful you.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6c0 2.4-1.4 4.5-3.5 5.5-.3-1.2-.6-3 .1-4.3.5-1.5 3.4-2 3.4-2s-.2-.5-.2-1.1c0-1-.6-1.8-1.4-1.8-.6 0-1 .5-1 1 0 .6.4 1 .4 1s-.3 1.5-1 2.7c-.5 1.2-1.4 1.6-2.3 1.6-1 0-1.8-.6-1.8-1.8 0-1.4.9-2.2 1.9-2.2.6 0 1 .4 1 .9z"/><circle cx="12" cy="12" r="10"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h5>Shop</h5><ul>
+          <li><a href="#rooms">Furniture</a></li><li><a href="#rooms">Lighting</a></li>
+          <li><a href="#rooms">Art & Ceramics</a></li><li><a href="#rooms">Rugs</a></li><li><a href="#edit">Sale</a></li></ul></div>
+        <div class="footer-col"><h5>Company</h5><ul>
+          <li><a href="#">About</a></li><li><a href="#">Trade Program</a></li>
+          <li><a href="#">Visit Showroom</a></li><li><a href="#">Journal</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div class="footer-col footer-nl"><h5>Newsletter</h5>
+          <p>Subscribe for updates and exclusive offers.</p>
+          <form class="footer-nl__form" id="footerNews">
+            <input type="email" placeholder="Email address" required aria-label="Email" />
+            <button type="submit" aria-label="Subscribe">&rarr;</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; <span id="year"></span> deKor. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <!-- CART -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Cart">
+    <div class="cart-drawer__head">
+      <h3>Your Cart</h3>
+      <svg class="cart-drawer__close" id="closeCart" viewBox="0 0 24 24" aria-label="Close cart"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </div>
+    <div class="cart-drawer__body" id="cartBody"><p class="cart-empty">Your cart is empty.<br>Discover our collection.</p></div>
+    <div class="cart-drawer__foot" id="cartFoot" style="display:none;">
+      <div class="cart-drawer__total"><span>Subtotal</span><span id="cartSubtotal">$0</span></div>
+      <button class="btn" style="width:100%;justify-content:center;">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
